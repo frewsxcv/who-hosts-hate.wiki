@@ -5,10 +5,11 @@
 - Domain registrar
 - DNS name severs
 
-# TLDs
+# Domains
 
-- https://nationalpolicy.institute/
-- https://washsummit.com/
+- nationalpolicy.institute
+- washsummit.com
+- jihadwatch.org
 
 # Subdomains
 
