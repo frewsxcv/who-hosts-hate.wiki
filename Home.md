@@ -13,5 +13,6 @@
 - 4chan.org
 - officialproudboys.com
 - godhatesfags.com
+- kiwifarms.net
 
 https://tch3.net/hg-dnsbl/blocklist.txt
