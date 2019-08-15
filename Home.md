@@ -20,4 +20,6 @@
 - stormfront.org
 - gab.com
 
-https://tch3.net/hg-dnsbl/blocklist.txt
+# Lists of sites
+
+- https://tch3.net/hg-dnsbl/blocklist.txt
