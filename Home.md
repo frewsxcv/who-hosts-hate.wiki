@@ -2,6 +2,7 @@
 
 - Search for all subdomains
 - Ping, and associate IP with datacenter
+- Domain registrar
 
 # Sites
 
