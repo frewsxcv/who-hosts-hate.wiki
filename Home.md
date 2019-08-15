@@ -12,5 +12,6 @@
 - breitbart.com
 - 4chan.org
 - officialproudboys.com
+- godhatesfags.com
 
 https://tch3.net/hg-dnsbl/blocklist.txt
