@@ -5,20 +5,14 @@
 - Domain registrar
 - DNS name severs
 
-# Sites
+# TLDs
 
-- www.dailywire.com
-- 8ch.net
-- foxnews.com
-- infowars.com
-- breitbart.com
-- 4chan.org
-- officialproudboys.com
-- godhatesfags.com
-- kiwifarms.net
-- prageru.com
-- stormfront.org
-- gab.com
+- https://nationalpolicy.institute/
+- https://washsummit.com/
+
+# Subdomains
+
+- https://freedomdefense.typepad.com/
 
 # Lists of sites
 
