@@ -5,5 +5,12 @@
 
 # Sites
 
-- https://www.dailywire.com/
-- 8chan
+- www.dailywire.com
+- 8ch.net
+- foxnews.com
+- infowars.com
+- breitbart.com
+- 4chan.org
+- officialproudboys.com
+
+https://tch3.net/hg-dnsbl/blocklist.txt
