@@ -16,5 +16,8 @@
 - officialproudboys.com
 - godhatesfags.com
 - kiwifarms.net
+- prageru.com
+- stormfront.org
+- gab.com
 
 https://tch3.net/hg-dnsbl/blocklist.txt
