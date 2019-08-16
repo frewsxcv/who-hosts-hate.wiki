@@ -7,13 +7,7 @@
 
 # Domains
 
-- nationalpolicy.institute
-- washsummit.com
-- jihadwatch.org
-- natall.com
-- bloodandhonourworldwide.co.uk
-- conservative-headlines.org
-- leagueofthesouth.com
+- 
 
 # Subdomains
 
