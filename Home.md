@@ -15,3 +15,4 @@
 - https://www.splcenter.org/fighting-hate/extremist-files/groups
 - https://en.wikipedia.org/wiki/Template:White_nationalism
 - https://en.wikipedia.org/wiki/List_of_organizations_designated_by_the_Southern_Poverty_Law_Center_as_hate_groups
+- https://en.wikipedia.org/wiki/List_of_white_nationalist_organizations#Europe
